@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>
+        Raqtify | Tennis, quantified.
+    </title>
+    <meta content="Raqtify is building the data and intelligence infrastructure for global tennis." name="description">
+    <meta content="" name="author">
+    <meta content="" name="keywords">
+    <meta
+        content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        name="viewport">
+    <!-- Fasty v1.0 || ex nihilo || February - March 2018 -->
+    <!-- style start -->
+    <link href="css/plugins.css" media="all" rel="stylesheet" type="text/css">
+    <link href="css/style.css" media="all" rel="stylesheet" type="text/css"><!-- style end -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/favicon.png">
+    <!-- google fonts start -->
+    <link
+        href="https://fonts.googleapis.com/css?family=Raleway:100,200,300,400,500,600,700,800,900%7CMontserrat:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet" type="text/css"><!-- google fonts end -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        /* Raqtify form feedback — intentionally subtle */
+        .raqtify-form-status {
+            min-height: 18px;
+            margin-top: 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: .2px;
+            line-height: 1.4;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(3px);
+            transition: opacity .2s ease, transform .2s ease;
+            pointer-events: none;
+        }
+
+        .raqtify-form-status.is-visible {
+            opacity: .8;
+            transform: translateY(0);
+        }
+
+        .raqtify-form-status.is-success {
+            color: rgba(255, 255, 255, .82);
+        }
+
+        .raqtify-form-status.is-error {
+            color: #ff8b8b;
+        }
+
+        .raqtify-form-status i {
+            margin-right: 5px;
+            font-size: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- preloader start -->
+    <div class="preloader-bg"></div>
+    <div id="preloader">
+        <div id="preloader-status">
+            <div class="preloader-position loader">
+                <span></span>
+            </div>
+        </div>
+    </div>
+    <div class="preloader-after">
+        <div class="preloader-after-inner"></div>
+    </div><!-- preloader end -->
+    <!-- home start -->
+    <!-- left side start -->
+    <div class="left-side-home">
+        <!-- header start -->
+        <div class="header">
+            <!-- logo start -->
+            <div class="logo"></div><!-- logo end -->
+            <!-- social icons start -->
+            <div class="social-icons-wrapper">
+                <ul class="social-icons">
+
+                    <li class="social-icon">
+                        <a href="https://www.linkedin.com/company/raqtify" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </li>
+
+                    <li class="social-icon">
+                        <a href="https://x.com/raqtify" target="_blank" rel="noopener noreferrer" aria-label="X">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </li>
+
+                    <li class="social-icon">
+                        <a href="https://github.com/raqtify" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </li>
+
+                    <li class="social-icon">
+                        <a href="https://www.instagram.com/raqtify" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </li>
+
+                    <li class="social-icon">
+                        <a href="https://www.facebook.com/raqtify" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </li>
+
+                    <li class="social-icon">
+                        <a href="https://www.youtube.com/@raqtify" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+
+                </ul>
+            </div><!-- social icons end -->
+        </div><!-- header end -->
+        <!-- container start -->
+        <div class="container-home">
+            <div class="introduction">
+                <!-- page title start -->
+                <h1 class="home-page-title">
+                    raqtify
+                </h1><!-- page title end -->
+                <!-- sign-up modal launcher start -->
+                <div class="sign-up-modal-launcher-wrapper">
+                    <a class="button-link button-link-home sign-up-modal-launcher"><span>Tennis, quantified.</span><i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div><!-- sign-up modal launcher end -->
+            </div><!-- divider start -->
+            <div class="dividerOT-home-bottom"></div><!-- divider end -->
+        </div><!-- container end -->
+    </div><!-- left side end -->
+    <!-- right side start -->
+    <div class="right-side">
+        <!-- container start -->
+        <div class="container">
+            <!-- countdown start -->
+            <!-- countdown end <div class="countdown">
+                <div class="countdown-till-launch">
+                    {dl} Till Launch
+                </div>
+                <h3>
+                    {dnnn}
+                </h3>
+            </div> -->
+            <!-- home page IMG/VIDEO slider description start -->
+            <div class="slide-all">
+                <div class="home-slide-content-all">
+                    <!-- <p>
+                        Beauty / Fashion
+                    </p>
+                    <h2>
+                        Simplicity is complex
+                    </h2>-->
+                </div>
+            </div><!-- home page IMG/VIDEO slider description end -->
+            <!-- home page IMG/VIDEO slider description start -->
+            <div class="slider-all"></div><!-- home page IMG/VIDEO slider description end -->
+        </div><!-- container end -->
+        <!-- home page IMG/VIDEO slider start -->
+        <div class="home-img-container">
+            <!-- YouTube video start -->
+            <div class="slide-img">
+                <!-- YouTube video containment start -->
+                <div class="overlay overlay-dark-60-video" id="videoContainment">
+                    <!-- YouTube video URL start -->
+                    <div class="overlay overlay-dark-60-video" id="videoContainment">
+                        <div id="raqVideo"></div>
+                    </div><!-- YouTube video URL end -->
+                </div><!-- YouTube video containment end -->
+                <!-- YouTube video mobile IMG start -->
+                <div class="YT-bg overlay overlay-dark-60-video-mobile"></div><!-- YouTube video mobile IMG end -->
+            </div><!-- YouTube video end -->
+        </div><!-- home page IMG/VIDEO slider end -->
+        <!-- section page IMG slider mobile start -->
+        <!-- about IMG mobile start -->
+        <div class="about-img-container mobile">
+            <div class="slide-img">
+                <img alt="BG Img" src="img/background/bg-1.webp">
+            </div>
+        </div><!-- about IMG mobile end -->
+        <!-- services IMG mobile start -->
+        <div class="services-img-container mobile">
+            <div class="slide-img">
+                <img alt="BG Img" src="img/background/bg-2.webp">
+            </div>
+        </div><!-- services IMG mobile end -->
+        <!-- works IMG mobile start -->
+        <div class="works-img-container mobile">
+            <div class="slide-img">
+                <img alt="BG Img" src="img/background/bg-3.webp">
+            </div>
+        </div><!-- works IMG mobile end -->
+        <!-- section page IMG slider mobile end -->
+    </div><!-- right side end -->
+    <!-- home end -->
+    <!-- sign up modal start -->
+    <div class="sign-up-modal">
+        <!-- container start -->
+        <div class="container">
+            <!-- center container start -->
+            <div class="center-container-sign-up-modal">
+                <!-- center block start -->
+                <div class="center-block-sign-up-modal">
+                    <!-- row start -->
+                    <div class="row center-block-sign-up-modal-padding-top">
+                        <!-- col start -->
+                        <div class="col-lg-12">
+                            <h2 class="section-heading">
+                                Raqtify Intelligence
+                            </h2>
+                            <p>
+                                Insights, research and intelligence from the global tennis ecosystem.
+                            </p>
+                        </div><!-- col end -->
+                    </div><!-- row end -->
+                    <!-- row start -->
+                    <div class="row">
+                        <!-- col start -->
+                        <div class="col-lg-12">
+                            <!-- newsletter form start -->
+                            <div id="subscribe-wrapper">
+                                <div id="newsletter">
+                                    <div class="newsletter">
+                                        <form action="#" id="subscribe" method="post" name="subscribe" novalidate>
+                                            <input class="subscribe-requiredField subscribe-email" id="subscribe-email"
+                                                name="email" placeholder="Email" type="email" autocomplete="email"
+                                                required>
+                                            <input name="company_website" type="text" tabindex="-1" autocomplete="off"
+                                                aria-hidden="true"
+                                                style="position:absolute;left:-9999px;opacity:0;pointer-events:none;">
+                                            <button class="c-btn fullwidth-liquid" id="submit-2"
+                                                type="submit"><span>Subscribe</span></button>
+                                            <div id="newsletter-status" class="raqtify-form-status" aria-live="polite">
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div><!-- newsletter form end -->
+                        </div><!-- col end -->
+                    </div><!-- row end -->
+                    <!-- row start -->
+                    <div class="row center-block-sign-up-modal-padding-bottom">
+                        <!-- col start -->
+                        <div class="col-lg-12">
+                            <div class="sign-up-modal-closer">
+                                <i class="fa-solid fa-xmark"></i>
+                            </div>
+                        </div><!-- col end -->
+                    </div><!-- row end -->
+                </div><!-- center block end -->
+            </div><!-- center container end -->
+        </div><!-- container end -->
+    </div><!-- sign up modal end -->
+    <!-- pages start -->
+    <section class="fireOT">
+        <!-- about start -->
+        <!-- section left start -->
+        <div class="fireOT-left left-side" id="about">
+            <!-- divider start -->
+            <div class="dividerOT about-top"></div><!-- divider end -->
+            <!-- container start -->
+            <div class="container">
+                <!-- row start -->
+                <div class="row">
+                    <!-- col start -->
+                    <div class="col-lg-12">
+                        <h2 class="section-subheading section-subheading-about">
+                            <span>Who we are</span>
+                        </h2>
+                        <h2 class="section-heading">
+                            About
+                        </h2>
+                    </div><!-- col end -->
+                </div><!-- row end -->
+                <!-- divider start -->
+
+                <!-- row start -->
+                <div class="row">
+                    <!-- col start -->
+                    <div class="col-md-12 col-sm-12 about-block">
+                        <p>
+                            Raqtify is a technology and intelligence company building the data infrastructure for global
+                            tennis.
+                            <br>
+                            Tennis generates an enormous amount of information every day. Players, coaches, courts,
+                            clubs, academies, tournaments, rankings, brands, equipment, organizations, and markets form
+                            a global ecosystem — yet its data remains fragmented across thousands of sources.
+                            <br>
+                            Raqtify exists to connect the dots.
+                            <br>
+                            We are building the Raqtify Graph, a structured and continuously enriched representation of
+                            the tennis ecosystem, transforming fragmented data into relationships, signals, and
+                            intelligence.
+                            <br>
+                            On top of this infrastructure, we are developing Data, APIs, Intelligence, AI, Research, and
+                            Search products to help brands, clubs, academies, federations, organizations, developers,
+                            and other industry participants better understand the game and make data-driven decisions.
+                            <br>
+                            We are starting in Brazil, progressively mapping the national tennis ecosystem. Our
+                            architecture and ambition, however, are global.
+                            <br>
+                            Our mission is simple:
+                            <br>
+                            Structure the world's tennis data and turn it into intelligence.
+                            <br>
+                            Raqtify
+                            The intelligence layer for global tennis.
+                            <br>
+                            Tennis, quantified.
+                        </p>
+                    </div><!-- col end -->
+
+                </div><!-- row end -->
+                <!-- divider start -->
+
+            </div><!-- container end -->
+            <!-- divider start -->
+            <div class="dividerOT out-bottom"></div><!-- divider end -->
+        </div><!-- section left end -->
+        <!-- section right start -->
+        <div class="fireOT-right right-side">
+            <!-- about IMG start -->
+            <div class="about-img-container">
+                <div class="slide-img">
+                    <img alt="BG Img" src="img/background/bg-2.webp">
+                </div>
+            </div><!-- about IMG end -->
+        </div><!-- section right end -->
+        <!-- about end -->
+        <!-- services start -->
+        <!-- section left start -->
+        <div class="fireOT-left left-side" id="services">
+            <!-- container start -->
+            <div class="container">
+                <!-- row start -->
+                <div class="row">
+                    <!-- col start -->
+                    <div class="col-lg-12">
+                        <h2 class="section-subheading">
+                            <span>What we build</span>
+                        </h2>
+                        <h2 class="section-heading">
+                            Intelligence
+                        </h2>
+                    </div><!-- col end -->
+                </div><!-- row end -->
+                <!-- divider start -->
+
+                <!-- row start -->
+                <div class="row">
+                    <!-- col start -->
+                    <div class="col-md-6 col-sm-12 services-block">
+                        <h4 class="service-heading">
+                            Data
+                        </h4>
+                        <div class="service-number-title">
+                            Data
+                        </div><!-- skills bar start -->
+                        <div class="show-skillbar">
+                            <!-- skill 1 start -->
+                            <div class="skillbar" data-percent="100">
+                                <span class="skillbar-title"></span>
+                                <div class="skillbar-bar"></div><span class="skill-bar-percent"></span>
+                            </div><!-- skill 1 end -->
+                        </div><!-- skills bar end -->
+                        <p>
+                            We collect, structure, resolve and connect tennis data from multiple sources, creating
+                            reliable
+                            infrastructure for research, products, applications and decision-making.
+                        </p>
+                    </div><!-- col end -->
+                    <!-- col start -->
+                    <div class="col-md-6 col-sm-12 services-block services-block-correction">
+                        <h4 class="service-heading">
+                            Intelligence
+                        </h4>
+                        <div class="service-number-title">
+                            AI
+                        </div><!-- skills bar start -->
+                        <div class="show-skillbar">
+                            <!-- skill 2 start -->
+                            <div class="skillbar" data-percent="100">
+                                <span class="skillbar-title"></span>
+                                <div class="skillbar-bar"></div><span class="skill-bar-percent"></span>
+                            </div><!-- skill 2 end -->
+                        </div><!-- skills bar end -->
+                        <p>
+                            Our intelligence layer turns connected data into discovery, analysis and signals — helping
+                            organizations understand markets, identify relationships and uncover opportunities across
+                            tennis.
+                        </p>
+                    </div><!-- col end -->
+                </div><!-- row end -->
+                <!-- divider start -->
+
+            </div><!-- container end -->
+            <!-- divider start -->
+            <div class="dividerOT out-bottom"></div><!-- divider end -->
+        </div><!-- section left end -->
+        <!-- section right start -->
+        <div class="fireOT-right right-side">
+            <!-- services IMG start -->
+            <div class="services-img-container">
+                <div class="slide-img">
+                    <img alt="BG Img" src="img/background/bg-1.webp">
+                </div>
+            </div><!-- services IMG end -->
+        </div><!-- section right end -->
+        <!-- services end -->
+        <!-- works start -->
+        <!-- section left start -->
+        <!-- works end -->
+        <!-- contact start -->
+        <!-- section left start -->
+        <div class="fireOT-left left-side" id="contact">
+            <!-- container start -->
+            <div class="container">
+                <!-- row start -->
+                <div class="row">
+                    <!-- col start -->
+                    <div class="col-lg-12">
+                        <h2 class="section-subheading">
+                            <span>Connect with us</span>
+                        </h2>
+                        <h2 class="section-heading">
+                            Contact
+                        </h2>
+                    </div><!-- col end -->
+                </div><!-- row end -->
+                <!-- divider start -->
+
+                <!-- row start -->
+                <div class="row">
+                    <!-- contact info start -->
+                    <div class="contact-info-wrapper">
+                        <!-- col start -->
+                        <div class="col-md-6 col-sm-12">
+                            <div class="contact-info-description">
+                                <i class="fa-solid fa-location-dot contact-info-description-img"></i> <span
+                                    class="contact-info-text">Raqtify<br>
+                                    Global Tennis Intelligence</span>
+                            </div>
+                        </div><!-- col end -->
+                        <!-- col start -->
+                        <div class="col-md-6 col-sm-12">
+                            <div class="contact-info-description">
+                                <i class="fa-solid fa-circle-info contact-info-description-img"></i> <span
+                                    class="contact-info-text"><a class="link-underline"
+                                        href="mailto:hello@raqtify.com">hello@raqtify.com</a></span><br>
+                                <span class="contact-info-text">Brazil · Global</span>
+                            </div>
+                        </div><!-- col end -->
+                    </div><!-- contact info end -->
+                </div><!-- row end -->
+                <!-- divider start -->
+
+                <!-- row start -->
+                <div class="row">
+                    <!-- col start -->
+                    <div class="col-lg-12">
+                        <!-- contact modal launcher start -->
+                        <div class="contact-modal-launcher-wrapper">
+                            <a class="button-link button-link-contact contact-modal-launcher"><span>Get in
+                                    touch</span><i class="fa-solid fa-arrow-right"></i></a>
+                        </div><!-- contact modal launcher end -->
+                    </div><!-- col end -->
+                </div><!-- row end -->
+                <!-- divider start -->
+
+                <!-- divider start -->
+                <div class="dividerOT out-bottom"></div><!-- divider end -->
+                <!-- row start -->
+                <div class="row">
+                    <!-- col start -->
+                    <div class="col-lg-12 text-center">
+                        <!-- copyright start -->
+                        <div class="copyright">
+                            <a class="link-underline" href="#">Raqtify</a> &copy; 2026. All Rights Reserved.
+                        </div><!-- copyright end -->
+                    </div><!-- col end -->
+                </div><!-- row end -->
+            </div><!-- container end -->
+            <!-- divider start -->
+            <div class="dividerOT out-bottom-last"></div><!-- divider end -->
+        </div><!-- section left end -->
+        <!-- section right start -->
+        <div class="fireOT-right right-side">
+            <!-- contact IMG start -->
+            <div class="contact-img-container">
+
+                <div class="slide-img">
+                    <img alt="BG Img" src="img/background/bg-3.webp">
+                </div>
+            </div><!-- contact IMG end -->
+        </div><!-- section right end -->
+        <!-- contact end -->
+    </section><!-- pages end -->
+    <!-- contact modal start -->
+    <div class="contact-modal">
+        <!-- container start -->
+        <div class="container">
+            <!-- center container start -->
+            <div class="center-container-contact-modal">
+                <!-- center block start -->
+                <div class="center-block-contact-modal">
+                    <!-- row start -->
+                    <div class="row center-block-contact-modal-padding-top">
+                        <!-- col start -->
+                        <div class="col-lg-12">
+                            <h2 class="section-heading">
+                                Get in touch
+                            </h2>
+                            <p>
+                                Let’s connect around tennis, data and intelligence.
+                            </p>
+                        </div><!-- col end -->
+                    </div><!-- row end -->
+                    <!-- row start -->
+                    <div class="row contact-modal-wrapper">
+                        <!-- col start -->
+                        <div class="col-lg-12">
+                            <!-- contact form start -->
+                            <div id="contact-form">
+                                <form action="#" id="form" method="post" name="send" novalidate>
+                                    <!-- col start -->
+                                    <div class="col-sm-4 col-md-4 col-lg-4">
+                                        <input class="requiredField name" id="name" name="name" placeholder="Name"
+                                            type="text" autocomplete="name" required>
+                                    </div><!-- col end -->
+                                    <!-- col start -->
+                                    <div class="col-sm-4 col-md-4 col-lg-4">
+                                        <input class="requiredField email" id="email" name="email" placeholder="Email"
+                                            type="email" autocomplete="email" required>
+                                    </div><!-- col end -->
+                                    <!-- col start -->
+                                    <div class="col-sm-4 col-md-4 col-lg-4">
+                                        <input class="requiredField subject" id="subject" name="subject"
+                                            placeholder="Subject" type="text" required>
+                                    </div><!-- col end -->
+                                    <div class="make-space">
+                                        <textarea class="requiredField message" id="message" name="message"
+                                            placeholder="Message" required></textarea>
+                                        <input name="company_website" type="text" tabindex="-1" autocomplete="off"
+                                            aria-hidden="true"
+                                            style="position:absolute;left:-9999px;opacity:0;pointer-events:none;">
+                                    </div>
+                                    <div>
+                                        <button class="c-btn fullwidth-liquid" id="submit" type="submit"><span>Send
+                                                message</span></button>
+                                        <div id="contact-status" class="raqtify-form-status" aria-live="polite"></div>
+                                    </div>
+                                </form>
+                            </div><!-- contact form end -->
+                        </div><!-- col end -->
+                    </div><!-- row end -->
+                    <!-- row start -->
+                    <div class="row center-block-contact-modal-padding-bottom">
+                        <!-- col start -->
+                        <div class="col-lg-12">
+                            <div class="contact-modal-closer">
+                                <i class="fa-solid fa-xmark"></i>
+                            </div>
+                        </div><!-- col end -->
+                    </div><!-- row end -->
+                </div><!-- center block end -->
+            </div><!-- center container end -->
+        </div><!-- container end -->
+    </div><!-- contact modal end -->
+    <!-- photoSwipe background start -->
+    <div aria-hidden="true" class="pswp" role="dialog" tabindex="-1">
+        <div class="pswp__bg"></div>
+        <div class="pswp__scroll-wrap">
+            <div class="pswp__container">
+                <div class="pswp__item"></div>
+                <div class="pswp__item"></div>
+                <div class="pswp__item"></div>
+            </div>
+            <div class="pswp__ui pswp__ui--hidden">
+                <div class="pswp__top-bar">
+                    <div class="pswp__counter"></div><button class="pswp__button pswp__button--close"
+                        title="Close (Esc)"></button> <button class="pswp__button pswp__button--share"
+                        title="Share"></button> <button class="pswp__button pswp__button--fs"
+                        title="Toggle fullscreen"></button> <button class="pswp__button pswp__button--zoom"
+                        title="Zoom in/out"></button>
+                    <div class="pswp__preloader">
+                        <div class="pswp__preloader__icn">
+                            <div class="pswp__preloader__cut">
+                                <div class="pswp__preloader__donut"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                    <div class="pswp__share-tooltip"></div>
+                </div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+                <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+                <div class="pswp__caption">
+                    <div class="pswp__caption__center"></div>
+                </div>
+            </div>
+        </div>
+    </div><!-- photoSwipe background end -->
+    <!-- to top arrow start -->
+    <a class="scrollToTop" href="#">
+        <div class="to-top-arrow to-top-arrow">
+            <i class="fa-solid fa-arrow-up"></i>
+        </div>
+    </a><!-- to top arrow end -->
+    <!-- scripts start -->
+    <script src="js/plugins.js">
+    </script>
+    <script src="js/fasty.js">
+    </script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+    <script>
+        // ============================================================
+        // RAQTIFY -> N8N WEBHOOKS
+        // Replace ONLY the two URLs below with your production webhooks.
+        // Use HTTPS URLs when the site is hosted on GitHub Pages.
+        // ============================================================
+        const RAQTIFY_WEBHOOKS = {
+            newsletter: 'https://n8n-n8n.ktyg7k.easypanel.host/webhook/raqtify-newsletter',
+            contact: 'https://n8n-n8n.ktyg7k.easypanel.host/webhook/raqtify-contact'
+        };
+
+        function isValidWebhookUrl(url) {
+            try {
+                const parsed = new URL(url);
+                return parsed.protocol === 'https:' && !url.includes('SEU-N8N.com');
+            } catch (error) {
+                return false;
+            }
+        }
+
+        const formStatusTimers = {};
+
+        function setFormStatus(elementId, message, isError = false, autoHide = true) {
+            const element = document.getElementById(elementId);
+            if (!element) return;
+
+            if (formStatusTimers[elementId]) {
+                clearTimeout(formStatusTimers[elementId]);
+                delete formStatusTimers[elementId];
+            }
+
+            if (!message) {
+                element.className = 'raqtify-form-status';
+                element.innerHTML = '';
+                return;
+            }
+
+            const icon = isError ? 'fa-solid fa-circle-exclamation' : 'fa-solid fa-check';
+            element.className = 'raqtify-form-status is-visible ' + (isError ? 'is-error' : 'is-success');
+            element.innerHTML = `<i class="${icon}" aria-hidden="true"></i>${message}`;
+
+            if (autoHide) {
+                formStatusTimers[elementId] = setTimeout(() => {
+                    element.classList.remove('is-visible');
+                    setTimeout(() => {
+                        element.className = 'raqtify-form-status';
+                        element.innerHTML = '';
+                    }, 220);
+                }, isError ? 5000 : 3500);
+            }
+        }
+
+        function setButtonState(button, loading, loadingText) {
+            if (!button) return;
+            const span = button.querySelector('span');
+            if (!button.dataset.originalText && span) {
+                button.dataset.originalText = span.textContent.trim();
+            }
+            button.disabled = loading;
+            if (span) {
+                span.textContent = loading ? loadingText : button.dataset.originalText;
+            }
+        }
+
+        async function sendToN8n(webhookUrl, payload) {
+            if (!isValidWebhookUrl(webhookUrl)) {
+                throw new Error('Webhook URL not configured.');
+            }
+
+            // application/x-www-form-urlencoded + no-cors keeps the request
+            // compatible with static hosting such as GitHub Pages without PHP.
+            const body = new URLSearchParams();
+            Object.entries(payload).forEach(([key, value]) => {
+                body.append(key, value == null ? '' : String(value));
+            });
+
+            await fetch(webhookUrl, {
+                method: 'POST',
+                mode: 'no-cors',
+                body
+            });
+        }
+
+        // Capture-phase listener prevents the template's legacy PHP/AJAX
+        // handlers from intercepting these two forms.
+        document.addEventListener('submit', async function (event) {
+            const form = event.target;
+            if (!form || (form.id !== 'subscribe' && form.id !== 'form')) return;
+
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+
+            // Simple honeypot. Real validation/rate limiting should also live in n8n.
+            const honeypot = form.querySelector('[name="company_website"]');
+            if (honeypot && honeypot.value.trim() !== '') {
+                form.reset();
+                return;
+            }
+
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            const submittedAt = new Date().toISOString();
+            const common = {
+                page_url: window.location.href,
+                page_host: window.location.hostname,
+                submitted_at: submittedAt,
+                user_agent: navigator.userAgent
+            };
+
+            if (form.id === 'subscribe') {
+                const button = document.getElementById('submit-2');
+                const email = document.getElementById('subscribe-email').value.trim();
+
+                setFormStatus('newsletter-status', '');
+                setButtonState(button, true, 'Sending...');
+
+                try {
+                    await sendToN8n(RAQTIFY_WEBHOOKS.newsletter, {
+                        form_type: 'newsletter',
+                        source: 'raqtify_website_newsletter',
+                        email,
+                        ...common
+                    });
+
+                    form.reset();
+                    setFormStatus('newsletter-status', 'Subscribed successfully.');
+                } catch (error) {
+                    console.error('Newsletter webhook error:', error);
+                    setFormStatus('newsletter-status', 'Unable to send. Please try again.', true);
+                } finally {
+                    setButtonState(button, false, 'Sending...');
+                }
+
+                return;
+            }
+
+            if (form.id === 'form') {
+                const button = document.getElementById('submit');
+
+                setFormStatus('contact-status', '');
+                setButtonState(button, true, 'Sending...');
+
+                try {
+                    await sendToN8n(RAQTIFY_WEBHOOKS.contact, {
+                        form_type: 'contact',
+                        source: 'raqtify_website_contact',
+                        name: document.getElementById('name').value.trim(),
+                        email: document.getElementById('email').value.trim(),
+                        subject: document.getElementById('subject').value.trim(),
+                        message: document.getElementById('message').value.trim(),
+                        ...common
+                    });
+
+                    form.reset();
+                    setFormStatus('contact-status', 'Message sent successfully.');
+                } catch (error) {
+                    console.error('Contact webhook error:', error);
+                    setFormStatus('contact-status', 'Unable to send. Please try again.', true);
+                } finally {
+                    setButtonState(button, false, 'Sending...');
+                }
+            }
+        }, true);
+    </script>
+
+    <script>
+        let raqPlayer;
+
+        function onYouTubeIframeAPIReady() {
+            raqPlayer = new YT.Player('raqVideo', {
+                videoId: 'WTD4nLBzbHY',
+
+                playerVars: {
+                    autoplay: 1,
+                    controls: 0,
+                    loop: 1,
+                    playlist: 'WTD4nLBzbHY',
+                    playsinline: 1,
+                    rel: 0,
+                    disablekb: 1
+                },
+
+                events: {
+                    onReady: function (event) {
+                        event.target.mute();
+                        event.target.setVolume(0);
+                        event.target.playVideo();
+                    },
+
+                    onStateChange: function (event) {
+                        if (event.data === YT.PlayerState.ENDED) {
+                            event.target.seekTo(0);
+                            event.target.playVideo();
+                        }
+                    }
+                }
+            });
+        }
+    </script><!-- scripts end -->
+</body>
+
+</html>

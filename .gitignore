@@ -1,0 +1,27 @@
+# === Sistemas Operacionais ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# === Editores / IDEs ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.project
+.settings/
+
+# === Logs ===
+*.log
+npm-debug.log*
+
+# === Ambiente & segredos ===
+.env
+.env.*
+*.local
+
+# === Configurações do Mailchimp (contêm API keys) ===
+mailchimp/config*.php
+mailchimp/*.config.php
